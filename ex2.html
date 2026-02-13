@@ -1,0 +1,46 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Lab3 -- Exercise 2</title> 
+</head>
+
+<body> 
+<h1>JavaScript Lab Exercise 2</h1> 
+    <script>
+        //  function add(a, b) {
+        //     sum = a + b;
+        //     return sum;
+        // }
+        // function subtract (a, b) {
+        //     difference = a - b;
+        //     return difference;
+        // } 
+        // function add(a, b = 5) {
+        //     sum = a + b;
+        //     return sum;
+        // }
+        // function subtract (a, b = 5) {
+        //     difference = a - b;
+        //     return difference;
+        // }
+        const add = (a, b) => {return a + b};
+        const subract = (a, b) => {return a - b};
+
+        const multiply = (a, b) => {return a * b};
+
+        const divide = (a, b) => {
+        if (b === 0) {
+            console.error("Error: Division by zero is not allowed.");
+            return undefined;
+            };
+        return a / b;
+        };
+        function calculator(num1, num2, operation) {
+            return operation(num1, num2);  
+        };
+        
+    </script> 
+</body> 
+</html>
