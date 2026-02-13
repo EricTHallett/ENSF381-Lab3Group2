@@ -1,0 +1,88 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Lab3 -- Exercise 1</title> 
+</head>
+
+<body> 
+    <h1>JavaScript Lab Exercise 1</h1> 
+    <script> 
+        var y = 10;
+        let x = 30;
+        const o = 60;
+
+        console.log(y);
+        console.log(x);
+        console.log(o);
+
+        x = y + o;
+
+        console.log(x);
+
+        try {
+        o = x + y;
+        } catch (error) {
+            console.error("Error: cannot reassign const")
+        }
+
+        console.log(o);
+
+        let string1 = "Hello, World!"
+        let string2 = "JavaScript is fun!"
+
+        console.log(string1);
+        console.log(string2);
+
+        let length = string1.length;
+
+        console.log(length);
+
+        let concat = string1.concat(string2);
+
+        console.log(concat);
+
+        let string3 = string2.replace("fun", "awesome");
+
+        console.log(string3);
+
+        let name = "Alice";
+        let age = 25
+
+        let greeting = `My name is ${name} and I am ${age} years old`;
+
+        console.log(greeting);
+
+        const students = ["Alice", "Tom", "Charlie"];
+        const ages = [19, 21, 20];
+
+        for (let i = 0; i < students.length; i++) {
+            let studentInfo = `My name is ${students[i]} and I am ${ages[i]} years old`;
+            console.log(studentInfo);
+        }
+
+        const currentDate = new Date();
+        const dateCA = currentDate.toLocaleString('en-CA');
+        const dateUS = currentDate.toLocaleString('en-US');
+        
+        console.log(dateCA);
+        console.log(dateUS);
+
+        const year = currentDate.getFullYear();
+        console.log(year);
+
+        const month = currentDate.getMonth() + 1;
+        console.log(month);
+
+        const day = currentDate.getDay();
+        console.log(day);
+
+        const weekday = currentDate.toLocaleDateString("en-CA", {weekday: "long"});
+        console.log(weekday);
+
+        
+    </script> 
+</body> 
+
+</html>
