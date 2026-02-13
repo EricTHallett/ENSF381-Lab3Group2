@@ -1,0 +1,81 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Lab3 -- Exercise 1</title> 
+</head>
+
+<body> 
+<h1>JavaScript Lab Exercise 1</h1> 
+    <script> 
+    //ex1A
+        var y = 10;
+        let x = 10;
+        const z = 60;
+
+        console.log(x);
+        console.log(y);
+        console.log(z);
+    try {
+        z = 20;
+    } catch (error) {
+        console.error('Error: cannot reassign const');        
+    }
+    //ex1B
+        let string1 = "Hello, World!" 
+        let string2 = "JavaScript is fun!" 
+
+        let strLength = string1.length;
+        console.log(strLength)
+
+        let concat = string1.concat(string2);
+        console.log(concat);
+
+        let string3 = string2.replace("fun","awesome");
+        console.log(string3);
+    //ex1C
+        let name = "Alice";
+        let age = 25;
+
+        let greeting = `My name is ${name} and I am ${age} years old`;
+        console.log(greeting);
+    //ex1D
+        const students = ["Alice", "Tom", "Charlie"];
+        const ages = [19, 21, 20]; 
+        for (let i = 0; i < students.length; i++) { 
+            let studentInfo = `My name is ${students[i]} and I am ${ages[i]} years old`; 
+            console.log(studentInfo); 
+        }
+    //ex1E       
+        const today = new Date();
+        console.log(today);
+
+        const year = today.getFullYear();
+        console.log(year);
+
+        const month = today.getMonth() + 1;
+        console.log(month);
+
+        const day = today.getDay();
+        console.log(day);
+
+        const weekdayName = today.toLocaleDateString("en-CA", {weekday: "long"});
+        console.log(weekdayName);
+
+        let season;
+        if (month === 12 || month === 1 || month === 2) {
+            season = "Winter";
+        } else if (month >= 3 && month <= 5) {
+            season = "Spring";
+        } else if (month >= 6 && month <= 8) {
+            season = "Summer";
+        } else {
+            season = "Fall";
+        }
+
+        console.log(`Current season is: ${season}`);
+
+    </script> 
+</body> 
+</html>
